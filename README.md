@@ -60,3 +60,8 @@ POST /api/transactions
 GET /api/transactions
 User Routes
 GET /api/user/profile
+
+## Live API
+
+Backend Live URL:
+https://finance-tracker-web-application-backend.onrender.com
